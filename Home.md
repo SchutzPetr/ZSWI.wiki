@@ -1,1 +1,1 @@
-![pokus](file:///Users/ondrejvane/Desktop/IMG_1843.PNG)### Welcome to the ZSWI wiki! 
+### Welcome to the ZSWI wiki! 
