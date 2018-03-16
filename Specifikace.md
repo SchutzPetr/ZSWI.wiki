@@ -3,8 +3,7 @@
 ### 1. verze
 [Náhled specifikace v.1 PDF](http://home.zcu.cz/~vaneo/Dokumenty/DSP_SVS_v1.pdf "Náhled specifikace v.1 PDF")
 
-Většina částí specifikace zadaveteli vyhovovala. 
-Části které budou aktualizovány jsou:
+Části které zadavateli nevyhovovali jsou posány v následujícím seznamu a budou zaprcovány do 2.verze:
 * Popis jednotlivých funkcí SW
 * Uživatelského rozhraní
 * Návrh datábaze
