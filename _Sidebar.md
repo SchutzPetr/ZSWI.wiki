@@ -2,8 +2,14 @@
 
 * [Home](https://github.com/SchutzPetr/ZSWI/wiki)
 
-* [Google.com](https://www.google.com/)
 
-**Getting started**
+**Menu**
 
-* [Seznam.cz](https://www.seznam.cz/)
+* [Poznámky ze schůzek](https://www.seznam.cz/)
+
+* [Specifikace](https://www.seznam.cz/)
+
+* [Poznámky](https://www.seznam.cz/)
+
+* [Ostatní](https://www.seznam.cz/)
+
