@@ -5,9 +5,9 @@
 
 **Menu**
 
-* [Poznámky ze schůzek](https://www.seznam.cz/)
-
 * [Specifikace](https://github.com/SchutzPetr/ZSWI/wiki/Specifikace)
+
+* [Poznámky ze schůzek](https://www.seznam.cz/)
 
 * [Poznámky](https://www.seznam.cz/)
 
