@@ -15,4 +15,4 @@ Většina částí specifikace zadaveteli vyhovovala.
 ### 2. verze
 [Náhled specifikace v.2 PDF](http://home.zcu.cz/~vaneo/Dokumenty/DSP_SVS_v1.pdf "Náhled specifikace v.2 PDF")
 
-Odevzdaná a schválená specifikace.
+Odevzdaná, schválená a podepsaná specifikace.
