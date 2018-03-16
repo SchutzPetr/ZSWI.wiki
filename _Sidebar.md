@@ -7,7 +7,7 @@
 
 * [Specifikace](https://github.com/SchutzPetr/ZSWI/wiki/Specifikace)
 
-* [Poznámky ze schůzek](https://www.seznam.cz/)
+* [Poznámky ze schůzek](https://github.com/SchutzPetr/ZSWI/wiki/Pozn%C3%A1mky-ze-sch%C5%AFzek)
 
 * [Poznámky](https://www.seznam.cz/)
 
