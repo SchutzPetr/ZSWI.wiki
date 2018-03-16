@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://www.seznam.cz/)
+* [Home](https://github.com/SchutzPetr/ZSWI/wiki)
 
 * [Google.com](https://www.google.com/)
 
