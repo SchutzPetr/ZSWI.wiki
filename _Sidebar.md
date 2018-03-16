@@ -11,5 +11,5 @@
 
 * [Poznámky](https://github.com/SchutzPetr/ZSWI/wiki/Pozn%C3%A1mky)
 
-* [Ostatní](https://www.seznam.cz/)
+* [Ostatní](https://github.com/SchutzPetr/ZSWI/wiki/Ostatn%C3%AD)
 
