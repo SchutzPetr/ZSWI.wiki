@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Seznam.cz](https://www.seznam.cz/)
+* [Home](https://www.seznam.cz/)
 
 * [Google.com](https://www.google.com/)
 
