@@ -13,5 +13,5 @@ Systém bude implementován jako webová aplikace, konkrétně jako SPA([Single-
 
 ### Použité technologie
 - Backend PHP
-- Frontend HTML5, CSS3, Javaccript, ReactJS
+- Frontend HTML5, CSS3, Javascript, ReactJS
 - Databáze MySQL
