@@ -12,7 +12,7 @@
 ***
 
 ### 2. verze
-[Náhled specifikace v.2 PDF](http://home.zcu.cz/~vaneo/Dokumenty/DSP_SVS_v2.pdf "Náhled specifikace v.2 PDF")
+[Náhled specifikace v.2 PDF](https://drive.google.com/open?id=1Qqb10jyf0z1r3xaTZ3Nu49Y8bA0q-OB9 "Náhled specifikace v.2 PDF")
 
 Odevzdaná, schválená a podepsaná specifikace.
 
