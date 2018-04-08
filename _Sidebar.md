@@ -5,7 +5,7 @@
 
 **Menu**
 
-* [Specifikace](https://github.com/SchutzPetr/ZSWI/wiki/Specifikace)
+* [Specifikace projektu](https://github.com/SchutzPetr/ZSWI/wiki/Specifikace)
 
 * [Poznámky ze schůzek](https://github.com/SchutzPetr/ZSWI/wiki/Pozn%C3%A1mky-ze-sch%C5%AFzek)
 
