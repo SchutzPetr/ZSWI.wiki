@@ -1,0 +1,1 @@
+### Objektová analýza
