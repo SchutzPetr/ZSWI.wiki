@@ -19,7 +19,7 @@ Odevzdaná, schválená a podepsaná specifikace.
 ***
 
 ### 2.1 verze
-[Náhled specifikace v.2.1 PDF](https://drive.google.com/open?id=1Qqb10jyf0z1r3xaTZ3Nu49Y8bA0q-OB9 "Náhled specifikace v.2 PDF")
+[Náhled specifikace v. 2.1 PDF](https://drive.google.com/open?id=1Qqb10jyf0z1r3xaTZ3Nu49Y8bA0q-OB9 "Náhled specifikace v.2 PDF")
 
 Přidání funkčnosti(tabulka zaměstnanců), úprava nasazení aplikace.
 Změny jsou žlutě podbarveny.
