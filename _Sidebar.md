@@ -13,7 +13,7 @@
 
 * [Programáorská příručka](https://github.com/SchutzPetr/ZSWI/wiki/Program%C3%A1torsk%C3%A1-p%C5%99%C3%ADru%C4%8Dka)
 
-* [Manuály](https://github.com/SchutzPetr/ZSWI/wiki/)
+* [Manuály](https://github.com/SchutzPetr/ZSWI/wiki/Manu%C3%A1ly)
 
 * [Testování](https://github.com/SchutzPetr/ZSWI/wiki/Testování)
 
