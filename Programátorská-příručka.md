@@ -5,8 +5,11 @@ Technologie a programovací jazyky jednotlivých podsystému jsou uvedeny v nás
 seznamu.
 
 • Databáze – MySQL
+
 • Backend – PHP
+
 • Frontend – CSS3, HTML5, JavaScript, ReactJS
+
 Komunikaci mezi frontendem a backend je za pomocí JavaScript Object Notation.
 
 
