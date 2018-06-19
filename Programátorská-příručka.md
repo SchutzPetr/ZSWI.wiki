@@ -3,8 +3,11 @@ V této kapitole budou pospány jedntlivé podsystémy docházkového systému a
 ## Jednotlivé podsystémy a použité technologie
 Technologie a programovací jazyky jednotlivých podsystému jsou uvedeny v následujícím
 seznamu.
+
 • Databáze – MySQL
+
 • Backend – PHP
+
 • Frontend – CSS3, HTML5, JavaScript, ReactJS
 
 
