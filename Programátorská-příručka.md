@@ -1,0 +1,1 @@
+V této kapitole budou pospány jedntlivé podsystémy docházkového systému a základní popis komunikace mezi nimi.
