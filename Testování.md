@@ -9,3 +9,8 @@ Tento dokument popisuje jednotlivé způsoby testování.
 
 Tento dokument jednotlivé realizované testy.
 [Testovací protokol](https://drive.google.com/open?id=1Y_iUjEHzYXPNbN5fpRPGTPSL4ClQK_Y7)
+
+***
+
+Tento dokument popisuje sadu realizovaných testů.
+[Sada realizovaných testů](https://drive.google.com/open?id=1Y_iUjEHzYXPNbN5fpRPGTPSL4ClQK_Y7)
