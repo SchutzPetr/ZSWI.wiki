@@ -4,7 +4,7 @@
 
 **BUILD + NASAZENÍ**
 
-* [Specifikace projektu](https://github.com/SchutzPetr/ZSWI/wiki/Build-a-nasazen%C3%AD)
+* [BUILD + NASAZENÍ](https://github.com/SchutzPetr/ZSWI/wiki/Build-a-nasazen%C3%AD)
 
 **Menu**
 
