@@ -33,4 +33,11 @@ Pro správné načtení konfiguračního souboru je zapotřebí nadefinovat `<ba
 </tbody>
 </table>
 
+# Backend
+Backendovou část aplikace není nutné sestavovat. Stačí pouze nahrát na příslušné umístění na webserveru.
 
+**POZOR!**
+Je zapotřebí dát pozor, aby nedošlo k přepsání konfiguračního souboru při nahrávání na server, aby jsme nemuseli znovu nastavovat připojení k DB
+
+## Konfigurace backendu
+Ke konfiguraci backendové části slouží soubor DB_conf.php a je možné jej nalézt ve složce backend/database. V tomto souboru nastavujeme pouze připojení k DB
