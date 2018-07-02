@@ -1,8 +1,8 @@
 **Wiki**
 
 * [Home](https://github.com/SchutzPetr/ZSWI/wiki)
-
-
+**BUILD + NASAZENÍ**
+* [Specifikace projektu](https://github.com/SchutzPetr/ZSWI/wiki/Specifikace)
 **Menu**
 
 * [Specifikace projektu](https://github.com/SchutzPetr/ZSWI/wiki/Specifikace)
