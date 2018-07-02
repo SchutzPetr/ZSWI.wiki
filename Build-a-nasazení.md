@@ -41,3 +41,7 @@ Je zapotřebí dát pozor, aby nedošlo k přepsání konfiguračního souboru p
 
 ## Konfigurace backendu
 Ke konfiguraci backendové části slouží soubor DB_conf.php a je možné jej nalézt ve složce backend/database. V tomto souboru nastavujeme pouze připojení k DB
+
+# Přihlášení do aplikace
+Po nainstalování aplikace je heslo nastavené na admin.
+Pro změnu hesla je zapotřebí nahrát nový hash do tabulky user_authentication. Heslo se vygeneruje pomocí http://students.kiv.zcu.cz/~schutzp/backend/api/v1/tools/generatePassword.php?password={PASSWORD} 
